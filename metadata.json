@@ -1,0 +1,6 @@
+{
+  "name": "FolioCraft",
+  "description": "Mobile graphic design studio for CVs, banners, flyers, on-device background removal, and high-resolution local image export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
